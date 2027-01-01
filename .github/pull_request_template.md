@@ -1,10 +1,16 @@
-# Description
+# Summary
 
-Describe the pull request. Typically a short summary for what you want to achieve and the reason.Please include issue/ticket link since we are using TDD and test cases should be listed before you create this branch. You should also update your test check list on the issue/ticket.
+<!-- Please provide a short summary of the changes made in this PR. -->
 
-## Changes
+### Important Details
 
-Use a bullet list to give change summary. The followings are example:
+<!-- Use bullet points to include important details. -->
 
-- Add document `Team.md` for #issue
-- Remove outdated fixtures
+- Issue(s) Closed: Closes <!-- Reference the issue number that was closed by this PR. -->
+
+## Checklist
+
+<!-- Fill x for fulfilled, ~ for unapplicable tasks. -->
+
+- [ ] Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format for the PR title
+- [ ] Link to at least one related issue (create one if none exist)
